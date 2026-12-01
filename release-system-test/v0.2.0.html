@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>release-system-test v0.2.0 — eYs3D Release Notes</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="../">eYs3D Release Notes</a></header>
+<main class="main">
+
+<p><a href="./">← release-system-test versions</a></p>
+<h1>release-system-test v0.2.0</h1>
+<p class="muted">2026-12-01</p>
+<div class="panel">
+  <h2>Version v0.2.0 introduces Linux ARM64 support, improved timestamp synchronization, and several stability fixes.</h2>
+  
+    <h3>Fixes</h3><ul><li>Resolved an issue where the device occasionally failed to reconnect after being unplugged and plugged back into the USB port.</li><li>Fixed a visual glitch where a black border appeared on the left side of depth images at 1280x720 resolution.</li><li>Fixed a memory leak issue that occurred during long recording sessions exceeding two hours.</li></ul>
+  
+    <h3>New Features</h3><ul><li>Added support for Linux ARM64 (aarch64) platforms, enabling direct execution on Jetson Orin.</li><li>Introduced a timestamp synchronization option (--sync-timestamp) to ensure aligned frames when recording with multiple cameras simultaneously.</li><li>Added support for exporting point clouds in PLY format.</li></ul>
+  
+    <h3>Other</h3><ul><li>The minimum supported Ubuntu version is now 20.04; Ubuntu 18.04 is no longer supported.</li><li>Updated the installation steps in the user manual.</li></ul>
+  
+  
+</div>
+<p><a class="btn" href="https://github.com/eYs3D/release-system-test/releases/tag/v0.2.0">Full release notes on GitHub ↗</a></p>
+
+</main>
+<footer class="foot">Summaries of each version for public eYs3D projects. Full release notes are on GitHub.</footer>
+</body>
+</html>
