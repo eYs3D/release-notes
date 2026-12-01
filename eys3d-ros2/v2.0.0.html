@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROS2 v2.0.0 — eYs3D Release Notes</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="../">eYs3D Release Notes</a></header>
+<main class="main">
+
+<p><a href="./">← ROS2 versions</a></p>
+<h1>ROS2 v2.0.0</h1>
+<p class="muted">2026-09-03</p>
+<div class="panel">
+  <h2>The eYs3D ROS 2 driver for stereo depth cameras has been updated to version 2.0.0 with improved calibration, hardware management, and standard ROS 2 pipeline integration.</h2>
+  
+    <h3>Fixes</h3><ul><li>Added a hardware reset feature to reconnect a frozen camera without needing to restart the software node</li><li>Implemented per-stream stall detection to automatically trigger a reconnection if a specific color or depth stream stops flowing</li></ul>
+  
+    <h3>New Features</h3><ul><li>Introduced in-stream self-calibration to re-align the stereo pair during a live stream without overwriting factory settings</li><li>Added URDF and xacro descriptions with 3D meshes for better hardware visualization and mounting accuracy</li><li>Updated image publishing to use stream namespaces, ensuring full compatibility with the standard ROS 2 image pipeline</li><li>Added self-describing parameters to make it easier to understand the meaning and range of each setting via the command line</li><li>Included bundled udev rules to simplify USB permission setup during the first run</li></ul>
+  
+    <h3>Other</h3><ul><li>Breaking Change: Image topic paths have been updated to a new namespace structure (e.g., /left_color is now /left_color/image_raw).</li><li>Breaking Change: Several parameters have been renamed to follow more conventional naming standards (e.g., &#39;ir_intensity&#39; is now &#39;ir_value&#39;).</li><li>The driver now supports G100+, R77, and G62 camera modules.</li></ul>
+  
+  
+</div>
+<p><a class="btn" href="https://github.com/eYs3D/eys3d-ros2/releases/tag/v2.0.0">Full release notes on GitHub ↗</a></p>
+
+</main>
+<footer class="foot">Summaries of each version for public eYs3D projects. Full release notes are on GitHub.</footer>
+</body>
+</html>
